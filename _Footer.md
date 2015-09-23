@@ -1,1 +1,1 @@
-arra @ pesta
+arra@pesta
